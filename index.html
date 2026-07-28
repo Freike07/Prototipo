@@ -1,0 +1,61 @@
+
+
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./style/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <Header id="cabecario">
+        <h3 style="font-family: Black Ops One, system-ui; font-weight: 400; font-style: normal; font-size: 35px;">ORÇAMENTOS</h3>
+    </Header>
+    
+    <!-- Corpo do codigo -->
+    <main id="area_total">
+        <!--Seção Formulario-->
+        <section id="conteiner_formulario">
+            <form action="" id="formulario">
+                <input type="text" placeholder="Serviço" id="type-servic">
+                <input type="number" placeholder="Valor" id="value">
+                <br>
+                <br>
+                <input type="button" value="Incluir">
+            </form>
+        </section>
+        <!--------------------------------->
+
+        <!--Seção Display de serviços selecionados/ gerador de PDF-->
+        <section id="conteiner_exibicao_function">
+            <!--Display-->
+            <div id="display">
+                
+            </div>
+            <!------------------>
+
+            <!--Seção de botoes com funçoes-->
+            <div id="botoes">
+                <input type="button" value="Apaga Serviço">
+                <input type="button" value="Gera PDF">
+            </div>
+            <!------------------------------->
+ 
+        </section>
+    </main>
+    <br>
+    
+    <footer id="rodape">
+        <h5>Desenvolvido Por Freike</Freike></h5>
+    </footer>
+    
+
+    <script src="./script/script.js"></script>
+</body>
+</html>
