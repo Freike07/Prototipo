@@ -52,18 +52,29 @@ body{
 }
 
 #formulario{
-    width: 60%
+    width: 80%
 }
 
-#type-servic{
-    
+label{
+    font-weight: bold;
+}
+.inputs-pag{
+    width: 100%;
     padding: 10px;
+    border: black 2px solid;
+    border-radius: 10px;
+    font-size: 10px;
+}
+#name-cliente{
+}
+#type-servic{
 }
 
 #value{
-    padding: 10px;
 }
 
+#botao_incluir{
+}
 
 
 
@@ -80,12 +91,27 @@ body{
     border-radius: 10px;
     background-color: rgb(177, 175, 173);
     display: inherit;
+    flex-direction: column;
+    align-items: center;
 }
 
 
+#display {
+    width: 80%;
+    height: 250px;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
 
+#date-clientName{
+    display: flex;
+    flex-direction: row;
+}
 
-
+#botoes{
+    display: flex;
+    flex-direction: row;
+}
 
 
 

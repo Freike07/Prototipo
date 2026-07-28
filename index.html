@@ -23,27 +23,52 @@
         <!--Seção Formulario-->
         <section id="conteiner_formulario">
             <form action="" id="formulario">
-                <input type="text" placeholder="Serviço" id="type-servic">
-                <input type="number" placeholder="Valor" id="value">
+
+                <label for="">Serviço:</label><br>
+                <select id="cor" name="cor"class="inputs-pag">
+                <option value="0">Selecione</option>
+                <option value="1">Portão Basculante</option>
+                <option value="2">Portão Deslizante</option>
+                <option value="3">Grade</option>
+                <option value="4">Escada</option>
+                <option value="5">Solda</option>
+                <option value="6">Reparo</option>
+                </select>
+
+                <label for="">Outros:</label><br>
+                <input type="text" placeholder="Serviço" id="type-servic" class="inputs-pag">
+                <label for="">Valor do Serviço:</label><br>
+                <input type="number" placeholder="Valor" id="value" class="inputs-pag">
                 <br>
                 <br>
-                <input type="button" value="Incluir">
+                <input type="button" id="botao_incluir" value="Incluir" class="inputs-pag">
             </form>
         </section>
         <!--------------------------------->
+
+
+
+
+
+
 
         <!--Seção Display de serviços selecionados/ gerador de PDF-->
         <section id="conteiner_exibicao_function">
             <!--Display-->
             <div id="display">
                 
-            </div>
+            </div><br>
             <!------------------>
-
+            
+            <div id="date-clientName">
+                <input type="date" name="" id="" class="inputs-pag"><br>
+                <input type="text" placeholder="Nome Cliente:" class="inputs-pag">
+            </div>
+            <br>
             <!--Seção de botoes com funçoes-->
             <div id="botoes">
-                <input type="button" value="Apaga Serviço">
-                <input type="button" value="Gera PDF">
+                <input type="button" value="Apaga Serviço" class="inputs-pag">
+                <input type="button" value="Gera PDF" class="inputs-pag">
             </div>
             <!------------------------------->
  
@@ -51,6 +76,12 @@
     </main>
     <br>
     
+
+
+
+
+
+
     <footer id="rodape">
         <h5>Desenvolvido Por Freike</Freike></h5>
     </footer>
