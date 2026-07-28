@@ -25,7 +25,7 @@
             <form action="" id="formulario">
 
                 <label for="">Serviço:</label><br>
-                <select id="cor" name="cor"class="inputs-pag">
+                <select id="selecao_servic" name="servicos"class="inputs-pag">
                 <option value="0">Selecione</option>
                 <option value="1">Portão Basculante</option>
                 <option value="2">Portão Deslizante</option>
@@ -36,7 +36,7 @@
                 </select>
 
                 <label for="">Outros:</label><br>
-                <input type="text" placeholder="Serviço" id="type-servic" class="inputs-pag">
+                <input type="text" placeholder="Serviço" id="type_servic" class="inputs-pag">
                 <label for="">Valor do Serviço:</label><br>
                 <input type="number" placeholder="Valor" id="value" class="inputs-pag">
                 <br>
@@ -55,7 +55,7 @@
         <!--Seção Display de serviços selecionados/ gerador de PDF-->
         <section id="conteiner_exibicao_function">
             <!--Display-->
-            <div id="display">
+            <div id="tela_de_orcamento">
                 
             </div><br>
             <!------------------>
@@ -86,7 +86,7 @@
         <h5>Desenvolvido Por Freike</Freike></h5>
     </footer>
     
-
+    <script src="./script/nota_serviços.js"></script>
     <script src="./script/script.js"></script>
 </body>
 </html>
