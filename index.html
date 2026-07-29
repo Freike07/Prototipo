@@ -26,13 +26,13 @@
 
                 <label for="">Serviço:</label><br>
                 <select id="selecao_servic" name="servicos"class="inputs-pag">
-                <option value="0">Selecione</option>
-                <option value="1">Portão Basculante</option>
-                <option value="2">Portão Deslizante</option>
-                <option value="3">Grade</option>
-                <option value="4">Escada</option>
-                <option value="5">Solda</option>
-                <option value="6">Reparo</option>
+                <option value="Selecione">Selecione</option>
+                <option value="Portão">Portão Basculante</option>
+                <option value="Portão Deslizante">Portão Deslizante</option>
+                <option value="Grade">Grade</option>
+                <option value="Escada">Escada</option>
+                <option value="Solda">Solda</option>
+                <option value="Reparo">Reparo</option>
                 </select>
 
                 <label for="">Outros:</label><br>
@@ -56,7 +56,20 @@
         <section id="conteiner_exibicao_function">
             <!--Display-->
             <div id="tela_de_orcamento">
-                
+                <table>
+                    <tr>
+                        <th>Serviço</th>
+                        <th>Valor</th>
+                    </tr>
+                    <tr>
+                        <td>Grade</td>
+                        <td>R$ 100,00</td>
+                    </tr>
+                    <tr>
+                        <td>Escada</td>
+                        <td>R$ 450,00</td>
+                    </tr>
+                </table>
             </div><br>
             <!------------------>
             
@@ -67,8 +80,8 @@
             <br>
             <!--Seção de botoes com funçoes-->
             <div id="botoes">
-                <input type="button" value="Apaga Serviço" class="inputs-pag">
-                <input type="button" value="Gera PDF" class="inputs-pag">
+                <input type="button" value="Apaga Serviço" id="remover_servico" class="inputs-pag">
+                <input type="button" value="Gera PDF" id="gerador_pdf" class="inputs-pag">
             </div>
             <!------------------------------->
  
