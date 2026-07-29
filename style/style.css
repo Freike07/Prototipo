@@ -109,6 +109,7 @@ label{
 
 #tabela{
     height: 181px;
+    overflow-y: auto;
 }
 
 table{

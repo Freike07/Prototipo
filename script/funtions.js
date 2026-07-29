@@ -27,3 +27,18 @@ function inserirServValores(servicoincl, valorincl) {
     
    
 }
+
+
+function atualizaTabela(servico,valor) {
+    
+for (let itens of orcamentos.itens) {
+    const gerarTr = document.createElement("tr");
+    const tdSevico = document.createElement("td");
+    const tdValor = document.createElement("td");
+
+}
+
+}
+
+
+

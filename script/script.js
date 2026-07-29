@@ -14,6 +14,8 @@ const btn_GerarPDF = document.getElementById("gerador_pdf");
 // ---------------- Visor de Serviços Incluidos --------------- //
 
 const visorServicosIncluidos = document.getElementById("tela_de_orcamento");
+const tbody = document.getElementById("base-linhas");
+
 
 
 //---------------------- Eventos -------------------//
@@ -27,12 +29,10 @@ function adicionarServico() {
     
     
     inserirServValores(servico,valorServico);    
-    onsole.log(orcamentos.itens);
+    console.log(orcamentos.itens);
 }
 
-function tabelaServicosValores(servico,valor) {
-    visorServicosIncluidos
-}
+
 
 
 
