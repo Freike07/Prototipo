@@ -27,7 +27,7 @@
                 <label for="">Serviço:</label><br>
                 <select id="selecao_servic" name="servicos"class="inputs-pag">
                 <option value="Selecione">Selecione</option>
-                <option value="Portão">Portão Basculante</option>
+                <option value="Portão Basculante">Portão Basculante</option>
                 <option value="Portão Deslizante">Portão Deslizante</option>
                 <option value="Grade">Grade</option>
                 <option value="Escada">Escada</option>
@@ -56,26 +56,44 @@
         <section id="conteiner_exibicao_function">
             <!--Display-->
             <div id="tela_de_orcamento">
-                <table>
-                    <tr>
-                        <th>Serviço</th>
-                        <th>Valor</th>
-                    </tr>
-                    <tr>
-                        <td>Grade</td>
-                        <td>R$ 100,00</td>
-                    </tr>
-                    <tr>
-                        <td>Escada</td>
-                        <td>R$ 450,00</td>
-                    </tr>
-                </table>
-            </div><br>
+               <div id="jucao-table-somar">
+                   <div id="tabela">
+
+                       <table>
+       
+                           <thead>
+                               <tr>
+                                   <th>Serviço</th>
+                                   <th>Valor</th>
+                               </tr>
+                           </thead>
+       
+                           <tbody>
+                               <tr>
+                                   <td>Grade</td>
+                                   <td>R$ 100,00</td>
+                               </tr>
+                               <tr>
+                                   <td>Escada</td>
+                                   <td>R$ 450,00</td>
+                               </tr>
+                           </tbody>
+                           
+                       </table>
+                   </div>
+   
+                   <div id="soma-valores">
+                       <h4>Valor Total</h4>
+                       <p>R$ 500,00</p>
+                   </div>
+               </div>
+               
+            </div>
             <!------------------>
-            
+            <br>
             <div id="date-clientName">
-                <input type="date" name="" id="" class="inputs-pag"><br>
-                <input type="text" placeholder="Nome Cliente:" class="inputs-pag">
+                <input type="date" name="" id="date_Orçamento" class="inputs-pag"><br>
+                <input type="text" placeholder="Nome Cliente:" id="name_cliente" class="inputs-pag">
             </div>
             <br>
             <!--Seção de botoes com funçoes-->
@@ -99,7 +117,8 @@
         <h5>Desenvolvido Por Freike</Freike></h5>
     </footer>
     
-    <script src="./script/nota_serviços.js"></script>
+    <script src="./script/nota_servicos_obj.js"></script>
+    <script src="./script/funtions.js"></script>
     <script src="./script/script.js"></script>
 </body>
 </html>

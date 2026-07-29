@@ -95,15 +95,63 @@ label{
     align-items: center;
 }
 
-
+/*---------------- o display de Serviços -----------*/
 #tela_de_orcamento {
     width: 85%;
     height: 200px;
-    border: 2px black solid;
+    
     border-radius: 10px;
     background-color: aliceblue;
     
 }
+
+
+
+#tabela{
+    height: 181px;
+}
+
+table{
+    width: 100%;
+    height: ;
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    border-collapse: collapse;
+    border: 2px solid rgb(140 140 140);
+}
+
+
+/*1 linha*/
+thead{
+    background-color: rgb(134, 131, 127);
+}
+
+th,td {
+  border: 1px solid rgb(160 160 160);
+  padding: 8px 10px;
+}
+th{
+    border-top: 10px;
+}
+
+td:last-of-type {
+  text-align: center;
+}
+
+
+#soma-valores{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    border-top:1px solid rgb(160 160 160) ;
+    border-radius:0px 0px 10px 10px;
+    background-color: rgb(134, 131, 127);
+}
+/*---------------- fim do display de Serviços -----------*/
+
 
 #date-clientName{
     display: flex;

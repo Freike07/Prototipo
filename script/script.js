@@ -1,49 +1,40 @@
-const servicoSelecionado = document.getElementById("selecao_servic");
-const servicoDescrito = document.getElementById("type_servic");
-const servicoValor = document.getElementById("value");
+// ------------ Inputs Elements ----------------- //
+const nameCliente = document.getElementById("name_cliente");//Elemento Input text| Nome do Cliente 
+const dataOrcamento = document.getElementById("date_Orçamento");//Elemento Input date| Data que orçameto foi feito
+const servicoSelecionado = document.getElementById("selecao_servic");//Elemento Input select| Seviço selecionado cadastrado
+const servicoDescrito = document.getElementById("type_servic");//Elemento Input text| Serviço não cadastrado, foi descrito 
+const servicoValor = document.getElementById("value");//Elemento Input number| Valor do Serviço 
 
+// ---------------- Botoes --------------------- //
 
-const btn_InclusaoServico = document.getElementById("botao_incluir");
-
-const visorServicosIncluidos = document.getElementById("tela_de_orcamento");
+const btn_InclusaoServico = document.getElementById("botao_incluir"); 
 const btn_remocaoServico = document.getElementById("remover_servico");
 const btn_GerarPDF = document.getElementById("gerador_pdf");
 
+// ---------------- Visor de Serviços Incluidos --------------- //
 
+const visorServicosIncluidos = document.getElementById("tela_de_orcamento");
+
+
+//---------------------- Eventos -------------------//
 btn_InclusaoServico.addEventListener("click", adicionarServico);
 
 function adicionarServico() {
     let servico = "";
-    if (servicoSelecionado.value !== "Selecione" && servicoDescrito.value !== "") {
-        alert("Utilize apenas um campo de serviço");
-        return;
-    } else if (servicoSelecionado.value === "Selecione" && servicoDescrito.value === ""){
-        alert("Informe um serviço");
-        return
-    } else if (servicoDescrito != ""){
-        servico = servicoDescrito.value;
-    } else {
-        servico = servicoSelecionado.value;
-    }
-
     let valorServico
-    if (servicoValor.value !== 0 && servicoValor.value !=="") {
-        valorServico = servicoValor.value
-    } else {
-        alert("Adicione um valor");
-        return;
-    }
+    servico = verificaServiço(servico);
+    valorServico = verificaValor(valorServico);
+    
     
     inserirServValores(servico,valorServico);    
-    
+    onsole.log(orcamentos.itens);
 }
+
 function tabelaServicosValores(servico,valor) {
     visorServicosIncluidos
 }
 
-function inserirServValores(servico, valor) {
-    orcamentos.itens.push({servico:servico,valor:valorServico});    
-}
+
 
 
 
