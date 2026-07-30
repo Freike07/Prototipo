@@ -4,3 +4,4 @@ const orcamentos = {
     itens: []
 }
 
+console.log(orcamentos.itens);

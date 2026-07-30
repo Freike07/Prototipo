@@ -20,17 +20,9 @@ const tbody = document.getElementById("base-linhas");
 
 //---------------------- Eventos -------------------//
 btn_InclusaoServico.addEventListener("click", adicionarServico);
+btn_remocaoServico.addEventListener("click", removeServic );
 
-function adicionarServico() {
-    let servico = "";
-    let valorServico
-    servico = verificaServiço(servico);
-    valorServico = verificaValor(valorServico);
-    
-    
-    inserirServValores(servico,valorServico);    
-    console.log(orcamentos.itens);
-}
+
 
 
 
